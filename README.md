@@ -474,6 +474,13 @@ $$
 となります。
 
 ```mermaid
+---
+config:
+  themeVariables:
+    xyChart:
+      plotColorPalette: "#E53935, #007BFF"
+  themeCSS: ".line-plot-0, .line-plot-1 { stroke-width: 5px !important; }"
+---
 xychart-beta
     title "問題規模と乗法の実行回数の関係（両対数表示）"
     x-axis "n = q" ["10^1", "10^2", "10^3", "10^4", "10^5", "10^6"]
