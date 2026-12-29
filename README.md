@@ -370,24 +370,6 @@ $$
 
 ユーザから全要素の積を求める要求があった場合には、根に格納されている値を取得するだけで答えが得られます。
 
-```mermaid
-flowchart LR
-    U["ユーザからの要求(b)"]
-    R["根に格納された値<br/>864"]
-    O["結果を返す<br/>p = 864"]
-
-    U --> R
-    R --> O
-
-    classDef root fill:#dbeafe,stroke:#2563eb,color:#111827,stroke-width:2px
-    classDef normal fill:#f1f5f9,stroke:#64748b,color:#111827
-
-    class R root
-    class U,O normal
-```
-
-**図3. 全要素の積を取得する処理**
-
 新たに乗法を実行する必要はありません。
 
 したがって、値の取得に要する時間計算量は、
